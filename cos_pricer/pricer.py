@@ -5,18 +5,12 @@ def fourier_price(M, a, b, r, T, g_0_func, g_n_func, psi_func,
     """
     Generic Fourier pricing function for European-style claims.
 
-    Parameters
-    ----------
-    M : int
-        Number of Fourier terms.
-    a, b : float
-        Truncation interval in log-price space.
-    r, T : float
-        Risk-free rate and maturity, used for discounting.
-    g_0_func : callable
-        Function returning the zero-frequency Fourier coefficient.
-    g_n_func : callable
-        Function returning the nth Fourier coefficient.
+    Parameters:
+    M : Number of Fourier terms.
+    a, b : Truncation interval in log-price space.
+    r, T : Risk-free rate and maturity, used for discounting.
+    g_0_func : Function returning the zero-frequency Fourier coefficient.
+    g_n_func : Function returning the nth Fourier coefficient.
     psi_func : callable
         Characteristic function of log(S_T).
     g_0_params, g_n_params, psi_params : dict, optional
